@@ -1,11 +1,11 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
-import EscolherFoto from './components/EscolherFoto';
-
+import CriarPublicacao from './components/CriarPublicacao';
+import { SafeAreaView } from 'react-native-safe-area-context';
 export default function App() {
   return (
     <View style={styles.container}>
-      <EscolherFoto/>
+      <CriarPublicacao/>
     </View>
   );
 }

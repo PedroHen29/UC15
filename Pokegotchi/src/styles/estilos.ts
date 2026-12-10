@@ -34,13 +34,12 @@ export const estilos = StyleSheet.create({
     borderRadius: 16,
     padding: 12,
     marginBottom: 16,
-    borderWidth: 2,
-    borderColor: cores.azul,
+    boxShadow: "0px 8px 12px rgba(0, 0, 0, 0.5)"
   },
   tituloCard: {
     fontSize: 18,
     fontWeight: 'bold',
-    color: cores.azul,
+    color: cores.preto,
     marginBottom: 8,
   },
   mensagem: {

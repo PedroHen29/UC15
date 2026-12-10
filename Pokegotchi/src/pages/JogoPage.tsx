@@ -88,7 +88,7 @@ export default function JogoPage({ pokemonInicial }: Props) {
   function alimentar() {
     setAtributos({
       ...atributos,
-      saciedade: limitar(atributos.saciedade + 30),
+      saciedade: limitar(atributos.saciedade + 20),
     });
   }
 
@@ -106,6 +106,7 @@ export default function JogoPage({ pokemonInicial }: Props) {
       felicidade: limitar(atributos.felicidade + 20),
       energia: limitar(atributos.energia - 10),
       saciedade: limitar(atributos.saciedade - 10),
+      higiene: limitar(atributos.higiene - 10)
     });
     ganharXp(10);
   }
@@ -125,11 +126,14 @@ export default function JogoPage({ pokemonInicial }: Props) {
     }
     if (atributos.saciedade < 20) {
       setAviso("Estou com muita fome para treinar! ");
+      return
     }
     setAtributos({
       ...atributos,
       energia: limitar(atributos.energia - 20),
       saciedade: limitar(atributos.saciedade - 15),
+      higiene: limitar(atributos.higiene - 15),
+      felicidade: limitar(atributos.felicidade - 20)
     });
     ganharXp(50);
   }

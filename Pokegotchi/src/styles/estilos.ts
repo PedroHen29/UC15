@@ -15,7 +15,7 @@ export const estilos = StyleSheet.create({
   },
   titulo: {
     color: cores.amarelo,
-    fontSize: 28,
+    fontSize: 50,
     fontWeight: 'bold',
     textAlign: 'center',
     textShadowColor: cores.azul,

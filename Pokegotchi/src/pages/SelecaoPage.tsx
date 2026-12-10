@@ -37,7 +37,7 @@ export default function SelecaoPage({ onEscolher }: Props) {
   return (
     <ScrollView contentContainerStyle={estilos.container}>
       <View style={estilos.cabecalho}>
-        <Text style={estilos.titulo}>Pokégotchi</Text>
+        <Text style={estilos.titulo}>Pokémon</Text>
         <Text style={estilos.subtitulo}>Escolha o seu Pokémon inicial!</Text>
       </View>
 

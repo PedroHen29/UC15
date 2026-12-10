@@ -3,6 +3,7 @@ import { Card, Chip, Text } from 'react-native-paper';
 import { Pokemon } from '../types/Pokemon';
 import { cores } from '../styles/cores';
 import { capitalizar, formatarNumero } from '../utils/funcoes';
+import { Droplet, Flame, Leaf, Skull } from 'lucide-react-native';
 
 interface Props {
   pokemon: Pokemon;
@@ -23,9 +24,19 @@ export default function PokemonCard({ pokemon, onPress }: Props) {
 
       <View style={styles.tipos}>
         {pokemon.tipos.map((tipo) => (
-          <Chip key={tipo} style={styles.chip} textStyle={styles.textoChip}>
-            {capitalizar(tipo)}
-          </Chip>
+          <Chip
+          key={tipo}
+          style={styles.chip}
+          textStyle={styles.textoChip}
+        >
+          {tipo === 'grass' ? (
+            <Leaf size={25} color="green" />
+          ) : tipo === 'fire' ? (
+            <Flame size={25} color="red"  />
+          ) : tipo === 'poison' ?(
+            <Skull size={25} color='purple'/>
+          ) : <Droplet size={25} color="blue" />}
+        </Chip>
         ))}
       </View>
 
@@ -81,7 +92,7 @@ const styles = StyleSheet.create({
   },
   chip: {
     marginHorizontal: 4,
-    backgroundColor: cores.azul,
+    backgroundColor: '#fff'
   },
   textoChip: {
     color: cores.branco,
